@@ -1,0 +1,23 @@
+# Visual Studio
+.vs/
+
+# Build files
+**/bin/
+**/obj/
+
+# Node.js
+**/node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Frontend build
+frontend/build/
+
+# Compiled executables
+*.exe
